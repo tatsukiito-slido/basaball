@@ -1,0 +1,21 @@
+<h1>小話一覧</h1>
+
+<%= link_to "ホームへ", root_path %>
+<%= link_to "新規投稿（小話）", new_tweet4_path %>
+<%= link_to "投手一覧へ", tweets_path %>
+<%= link_to "野手一覧へ", tweet2s_path %>
+<%= link_to "その他一覧へ", tweet3s_path %>
+<%= link_to "小話一覧へ", tweet4s_path %>
+
+<div class="tweets-container">
+  <% @tweet4s.each do |t| %>
+    <div class="tweet-card">
+      <strong><%= t.name %></strong><br>
+      <p class="explain"><%= t.explain %></p>
+      <p class="example"><em><%= t.example %></em></p>
+
+      <%= link_to "編集する", edit_tweet4_path(t.id), class: "btn btn-primary" %>
+      <%= button_to "削除する", tweet4_path(t.id), method: :delete, class: "btn btn-danger" %>
+    </div>
+  <% end %>
+</div>

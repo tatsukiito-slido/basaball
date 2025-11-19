@@ -1,0 +1,24 @@
+<h1>投手一覧</h1>
+
+<%= link_to "ホームへ", root_path %>
+<%= link_to "新規投稿（投手）", new_tweet_path %>
+<%= link_to "野手一覧へ", tweet2s_path %>
+<%= link_to "その他一覧へ", tweet3s_path %>
+<%= link_to "小話一覧へ", tweet4s_path %>
+
+<div class="tweets-container">
+  <% @tweets.each do |t| %>
+    <div class="tweet-card">
+    <strong><%= t.name %></strong><br>
+      <p class="explain"><%= t.explain %></p>
+      <p class="example"><%= t.example %></p>
+
+      <!-- 編集・削除ボタンもブロック内に入れる -->
+      <%= link_to "編集する", edit_tweet_path(t.id), class: "btn btn-primary" %>
+      <%= button_to "削除する", tweet_path(t.id), method: :delete %>
+    </div>
+  <% end %>
+</div>
+
+
+ 

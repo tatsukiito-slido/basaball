@@ -1,0 +1,71 @@
+.tweets-container {
+  width: 50%;
+  margin: 10px auto;
+}
+
+h1 {
+  text-align: center;
+  color: #ff0000;           /* 文字色は赤 */
+  background-color: #ffff99; /* h1の背景色（淡い黄色） */
+  font-family: 'Arial Black', Gadget, sans-serif; /* フォント変更 */
+  padding: 10px;             /* 周囲に余白を追加 */
+  border-radius: 8px;        /* 角を丸くする（任意） */
+}
+
+.main-box {
+  margin: 5px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.explain {
+  color: red;                /* 赤文字 */
+  margin-top: 5px;           /* 上に余白 */
+  margin-bottom: 5px;        /* 下に余白 */
+}
+
+.button-column {
+  display: flex;
+  flex-direction: column; /* 縦に並べる */
+  gap: 10px;              /* ボタンの間隔 */
+  margin-top: 20px;
+}
+
+.tweet-card {
+  border: 3px solid #003366;    // 濃い青の枠
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.slideshow-container {
+  position: relative;
+  max-width: 800px; /* スライド全体の幅を制限 */
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.slide {
+  display: none;
+}
+
+.slide-image {
+  width: 100%;
+  height: 400px; /* 高さを固定（お好みで変更可） */
+  object-fit: cover; /* はみ出しをきれいにトリミング */
+}
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from { opacity: .4; } 
+  to { opacity: 1; }
+}
+
+  
+

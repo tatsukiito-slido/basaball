@@ -1,0 +1,21 @@
+<h1>小話を新規投稿</h1>
+
+<%= form_with model: @tweet4, local: true do |f| %>
+    <%= f.label :name, "名前" %><br>
+    <%= f.text_field :name %>
+  </div>
+
+  <div>
+    <%= f.label :explain, "説明" %><br>
+    <%= f.text_area :explain %>
+  </div>
+
+  <div>
+    <%= f.label :example, "例" %><br>
+    <%= f.text_area :example %>
+  </div>
+
+  <%= f.submit "投稿", class: "btn btn-success" %>
+<% end %>
+
+<%= link_to "一覧に戻る", tweet4s_path, class: "btn btn-secondary" %>
